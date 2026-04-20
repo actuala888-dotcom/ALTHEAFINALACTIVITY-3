@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="header">
+            <div class="flower">🌸</div>
+            <h1>Grade Calculator</h1>
+            <div class="flower">🌸</div>
+        </div>
+
+        <div class="stickers">🌸 ✨ 📚 📝 🎓 💖</div>
+
+        <input type="text" id="name" placeholder="👤 Student Name">
+
+        <!-- QUIZ + LAB -->
+        <div class="top-sections">
+
+            <div class="mini-box">
+                <h4>📝 Quiz</h4>
+                <input type="number" id="q1" placeholder="Quiz 1" oninput="autoCompute()">
+                <input type="number" id="q2" placeholder="Quiz 2" oninput="autoCompute()">
+                <input type="number" id="q3" placeholder="Quiz 3" oninput="autoCompute()">
+                <input type="text" id="quizTotal" placeholder="Total" disabled>
+            </div>
+
+            <div class="mini-box">
+                <h4>🧪 Laboratory</h4>
+                <input type="number" id="l1" placeholder="Lab 1" oninput="autoCompute()">
+                <input type="number" id="l2" placeholder="Lab 2" oninput="autoCompute()">
+                <input type="number" id="l3" placeholder="Lab 3" oninput="autoCompute()">
+                <input type="text" id="labTotal" placeholder="Total" disabled>
+            </div>
+
+        </div>
+
+        <!-- TABLE -->
+        <div class="input-table">
+
+            <div class="table-header">
+                <span>Quiz (20%)</span>
+                <span>Laboratory (30%)</span>
+                <span>Assignment (10%)</span>
+                <span>Attendance (10%)</span>
+                <span>Exam (30%)</span>
+            </div>
+
+            <div class="table-row">
+                <input type="text" id="quizDisplay" disabled>
+                <input type="text" id="labDisplay" disabled>
+                <input type="number" id="g3">
+                <input type="number" id="g4">
+                <input type="number" id="g5">
+            </div>
+
+        </div>
+
+        <button onclick="calculate()">✨ Compute & Save 🎀</button>
+
+        <h2 id="result" class="final-box">🎯 Final Grade: --</h2>
+
+        <p class="motivation">💡 "Every grade is a step closer to success!"</p>
+
+        <!-- RECORDS -->
+        <div class="records">
+            <h3>📚 Student Records</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Quiz</th>
+                        <th>Laboratory</th>
+                        <th>Assignment</th>
+                        <th>Attendance</th>
+                        <th>Exam</th>
+                        <th>Final</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="recordBody"></tbody>
+            </table>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

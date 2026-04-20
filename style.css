@@ -1,0 +1,218 @@
+*{
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+body{
+    margin:0;
+    background: linear-gradient(135deg,#ff9ebd,#ffd1dc,#ffe4ec);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:100%;
+    max-width:800px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(255,105,180,0.3);
+    animation:fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(10px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.header{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    color:#ff4f81;
+}
+
+.stickers{
+    text-align:center;
+    margin:10px;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin:4px 0;
+    border-radius:10px;
+    border:2px solid #ffd1dc;
+    text-align:left;
+}
+
+/* BOXES */
+.top-sections{
+    display:flex;
+    gap:10px;
+}
+
+.mini-box{
+    flex:1;
+    border:2px solid #ffb6c1;
+    padding:10px;
+    border-radius:15px;
+    background:#fff0f5;
+}
+
+/* TABLE HEADER */
+.table-header{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    background:#ffb6c1;
+    padding:8px;
+    border-radius:10px;
+    margin-top:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* ROW */
+.table-row{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:5px;
+    margin-top:5px;
+}
+
+/* FINAL BOX */
+.final-box{
+    text-align:center;
+    background:#ffe4ec;
+    padding:10px;
+    border-radius:15px;
+    margin-top:10px;
+    color:#ff4f81;
+}
+
+/* QUOTE */
+.motivation{
+    text-align:center;
+    font-style:italic;
+    color:#ff4f81;
+    margin-top:10px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    margin-top:10px;
+    border-collapse:collapse;
+}
+
+th, td{
+    border:2px solid #ffb6c1;
+    padding:8px;
+    text-align:center;
+}
+
+th{
+    background:#ffe4ec;
+    color:#ff4f81;
+}
+
+/* BUTTONS */
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg,#ff4f81,#ff85a2);
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* ACTION BUTTONS */
+td button{
+    width:auto;
+    margin:2px;
+    padding:5px 8px;
+}
+
+/* =========================
+   📱 RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .card {
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    /* STACK QUIZ + LAB */
+    .top-sections {
+        flex-direction: column;
+    }
+
+    /* MAKE TABLE SCROLLABLE */
+    .input-table {
+        overflow-x: auto;
+    }
+
+    .table-header,
+    .table-row {
+        min-width: 600px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .final-box {
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    input {
+        font-size: 14px;
+    }
+
+    th, td {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .mini-box {
+        padding: 8px;
+    }
+
+    .stickers {
+        font-size: 14px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
